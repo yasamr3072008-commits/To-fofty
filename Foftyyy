@@ -7,7 +7,7 @@
 
   <!-- وسوم المعاينة لما تبعت الرابط على إنستغرام أو واتساب -->
   <meta property="og:title" content="Open me! 💌" />
-  <meta property="og:description" content="A little interactive letter made just for you." />
+  <meta property="og:description" content="حبيت اصالحك ف عملت دي ليكي يا كوكو" />
   <meta property="og:image" content="cover.jpg" />
 
   <!-- خطوط أنيقة من Google Fonts -->
@@ -338,7 +338,7 @@
 
     <!-- الهيدر -->
     <header id="top">
-      <h1 class="script-title">Happy Birthday, Love</h1>
+      <h1 class="script-title">to fofaa, myLove</h1>
       <p class="subtitle">A little letter made just for you</p>
 
       <div class="hero-polaroids">
@@ -374,10 +374,10 @@
       <div class="letter-card">
         <h3>My Dearest,</h3>
         <p>
-       عارف انك مضايقه مني جدا ومش طايقه تبصي ف وشي حتي بس حبيت اقولك اني بحبك اوي بجد
-         
+        عارف انك مضايقه مني جدا ومش طايقه تبصي ف وشي حتي بس حبيت اقولك اني بحبك اوي بجد
+         ومقدرش ابعد عنك ابدا 
         </p>
-           بحبك يا فوفتي
+         love you so much 
         <p>
         </p>
         <div class="letter-sign">Always yours ♥</div>
